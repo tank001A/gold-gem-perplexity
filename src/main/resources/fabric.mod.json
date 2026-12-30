@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "goldgem",
+  "version": "${version}",
+  "name": "Gold Gem",
+  "description": "Server-side offhand artifact. Vanilla clients can join.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.goldgem.GoldGemMod"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
